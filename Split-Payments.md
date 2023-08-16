@@ -91,7 +91,7 @@ export default {
     return {
       paymentData: {
         tx_ref: this.generateReference(),
-        amount: "6000",
+        amount: "1000",
         currency: "NGN",
         subaccounts: [
           {
