@@ -14,7 +14,7 @@ You can generate a payment modal to collect payments from your users using eithe
 Read more about the underlying infrastructure [here](https://developer.flutterwave.com/docs/collecting-payments/inline).
 
 
-### Flutterwave Component
+## Flutterwave Component
 
 This section describes how you can utilize the in-built Flutterwave component to generate a payment modal and collect payments from your users.
 
