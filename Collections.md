@@ -2,13 +2,21 @@
     <img title="Flutterwave" height="200" src="https://flutterwave.com/images/logo/full.svg" width="50%"/>
 </p>
 
-### Overview
+## Overview
 
-This section discusses methods that you can use to generate a payment modal to collect payments from your users.
+We recommend reading the [main readme](/README.md) first, to understand the requirements for using the library and how to initiate this in your apps. This guide assumes you've read that.
+
+You can generate a payment modal to collect payments from your users using either the in-built component or the global methods, and optionally specify an action that would run when the payment modal is closed:
+1. [Using as a component](#flutterwave-component)
+2. [Calling the Flutterwave method](#flutterwave-method)
+3. [Closing the payment modal](#close-payment-modal)
+
+Read more about the underlying infrastructure [here](https://developer.flutterwave.com/docs/collecting-payments/inline).
+
 
 ### Flutterwave Component
 
-This utilizes the in-built Flutterwave component to generate the payment modal.
+This section describes how you can utilize the in-built Flutterwave component to generate a payment modal and collect payments from your users.
 
 **Method 1** 
 
@@ -133,9 +141,9 @@ export default {
 ```
 
 
-### Flutterwave method
+## Flutterwave method
 
-This utilizes the global Flutterwave method to generate the payment modal.
+This section describes how you can utilize the global Flutterwave method to generate a payment modal and collect payments from your users.
 
 **Using the '$payWithFlutterwave()' method**
 
@@ -264,9 +272,9 @@ export default {
 ```
 
 
-### Close payment modal
+## Close payment modal
 
-This shows how you can optionally specify an action that runs when the payment modal is closed.
+This section describes how you can optionally specify an action that runs when the payment modal is closed.
 
 **Using the "$closePaymentModal()" method**
 
