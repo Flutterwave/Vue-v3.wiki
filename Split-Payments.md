@@ -15,7 +15,7 @@ This describes how to split payments collected from your users. You can choose t
 1. [Using the defaults](#using-the-defaults)
 2. [Overriding the defaults](#overriding-the-defaults)
 
-## Using the defaults
+### Using the defaults
 
 ```html
 <template>
@@ -75,7 +75,7 @@ export default {
 ```
 
 
-## Overriding the defaults
+### Overriding the defaults
 
 ```html
 <template>
