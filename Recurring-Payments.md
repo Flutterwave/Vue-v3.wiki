@@ -4,7 +4,7 @@
 
 ## Overview
 
-We recommend reading the [main readme](/README.md) first, to understand the requirements for using the library and how to initiate this in your apps. You would aso need to have previously created a payment plan (you can find a guide [here](https://developer.flutterwave.com/docs/recurring-payments/payment-plans)). This guide assumes you've read these.
+We recommend reading the [main readme](https://github.com/Flutterwave/Vue-v3#readme) first, to understand the requirements for using the library and how to initiate this in your apps. You would aso need to have previously created a payment plan (you can find a guide [here](https://developer.flutterwave.com/docs/recurring-payments/payment-plans)). This guide assumes you've read these.
 
 Also, this page simply provides a sample for adding a user to a payment plan. If you would like to view the general steps to generate a payment modal to collect payments from your users, you can refer to the [collections guide](https://github.com/Flutterwave/Vue-v3/wiki/Collections).
 
