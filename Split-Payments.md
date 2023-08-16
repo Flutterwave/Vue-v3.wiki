@@ -6,7 +6,7 @@
 
 We recommend reading the [main readme](/README.md) first, to understand the requirements for using the library and how to initiate this in your apps. You would aso need to have previously created a collection subaccount (you can find a guide [here](https://developer.flutterwave.com/docs/collecting-payments/split-payments)). This guide assumes you've read these.
 
-Also, this page simply provides a sample for initiating a split payment when collecting payments from your users. If you would like to view the general steps to generate a payment modal to collect payments from your users, you can refer to the [collections guide](https://github.com/Flutterwave/Vue-v3.wiki.git).
+Also, this page simply provides a sample for initiating a split payment when collecting payments from your users. If you would like to view the general steps to generate a payment modal to collect payments from your users, you can refer to the [collections guide](https://github.com/Flutterwave/Vue-v3/wiki/Collections).
 
 
 ## Utilizing subaccounts
