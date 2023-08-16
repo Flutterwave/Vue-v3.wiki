@@ -4,7 +4,7 @@
 
 ## Overview
 
-We recommend reading the [main readme](/README.md) first, to understand the requirements for using the library and how to initiate this in your apps. This guide assumes you've read that.
+We recommend reading the [main readme](https://github.com/Flutterwave/Vue-v3#readme) first, to understand the requirements for using the library and how to initiate this in your apps. This guide assumes you've read that.
 
 You can generate a payment modal to collect payments from your users using either the in-built component or the global methods, and optionally specify an action that would run when the payment modal is closed:
 1. [Using as a component](#flutterwave-component)
