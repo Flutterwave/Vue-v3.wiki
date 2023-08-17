@@ -100,7 +100,7 @@ export default {
             // Subaccount gets: (1000 - 14) * 0.8 = 788.8
             // You get: (1000 - 14) * 0.2 = 197.2
             transaction_charge_type: "percentage",
-            transaction_charge: 4200,
+            transaction_charge: 0.2,
           },
           {
             id: "RS_A8EB7D4D9C66C0B1C75014EE67D4D663",
