@@ -96,7 +96,7 @@ export default {
         subaccounts: [
           {
             id: "RS_FB312AA6C2C84A13421F3079E714F2CB",
-            // If you want a commission of 20% 0f the settled amount
+            // If you want a 20% commission on the settled amount
             // Subaccount gets: (1000 - 14) * 0.8 = 788.8
             // You get: (1000 - 14) * 0.2 = 197.2
             transaction_charge_type: "percentage",
