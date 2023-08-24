@@ -105,7 +105,7 @@ export default {
           {
             id: "RS_A8EB7D4D9C66C0B1C75014EE67D4D663",
             // If you want a commission of 150 naira only
-            // Subaccount gets: 1000 - 150 - 14 = 850
+            // Subaccount gets: 1000 - 150 - 14 = 836
             // You get: 150
             transaction_charge_type: "flat",
             transaction_charge: 150,
