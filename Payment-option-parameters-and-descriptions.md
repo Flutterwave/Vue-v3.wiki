@@ -1,5 +1,5 @@
 ## Overview
-There are a couple of parameters that can be specified when utilizing either the in-built component or the global methods to generate a payment modal to collect payment from your users. This section describes them.
+There are a couple of parameters that can be specified when utilizing either the in-built component or the global methods to generate a payment modal to collect payment from your users. This section describes them:
 
 | Parameter  | Required? | Description |
 | ------------- | ------------- | ------------- |
