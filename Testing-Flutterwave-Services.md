@@ -10,8 +10,8 @@ We've got test card and bank account details for you to use when testing. The ca
 
 ## OTPs
 Any OTP passed in test transactions will pass validation. However, you can use these special OTPs to mock specific error scenarios:
-1. WRONG OTP: 5548
-2. INSUFFICIENT FUNDS: 6648
+1. WRONG OTP: `5548`
+2. INSUFFICIENT FUNDS: `6648`
 
 
 ## Bank Accounts
@@ -24,7 +24,7 @@ Bank account details to use to make a mock payment.
 | Access Bank (044)| 0690000033     | 12345 |
 | Access Bank (044)| 0690000034     | 12345 |
 
-Pro Tip: If you need more Access Bank test account numbers, you can keep incrementing the last digit of the test account numbers above to get new test account numbers, right up to 0690000041.
+Pro Tip: If you need more Access Bank test account numbers, you can keep incrementing the last digit of the test account numbers above to get new test account numbers, right up to `0690000041`.
 
 ## Mobile Money
 
@@ -87,7 +87,7 @@ Here are some credentials to help you test some billers.
 | DSTV   | Smart card number | 0025401100    |
 | EKEDC  | Meter number      | 1101160434535 |
 
-The Biller type for making mock DSTV payments is DSTV Payment.
+The Biller type for making mock DSTV payments is `DSTV Payment`.
 
 
 ## BVN Credentials
