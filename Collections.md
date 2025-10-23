@@ -16,7 +16,7 @@ Read more about the underlying infrastructure [here](https://developer.flutterwa
 
 ## Flutterwave Component
 
-This section describes how you can utilize the in-built Flutterwave component to generate a payment modal and collect payments from your users.
+This section describes how you can utilize the built-in Flutterwave component to generate a payment modal and collect payments from your users.
 
 **Method 1** 
 
